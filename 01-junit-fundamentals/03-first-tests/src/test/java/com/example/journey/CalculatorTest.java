@@ -14,12 +14,25 @@ public class CalculatorTest {
     @Test
     void addingPositiveAndNegativeNumberReturnsTheirSum(){
         Calculator calculator = new Calculator();
-        assertEquals(1, calculator.add(-1, 1));
+        assertEquals(0, calculator.add(-1, 1));
     }
 
     @Test
     void subtractingSmallerNumbersFromLargerNumbersReturnsPositiverDifference(){
         Calculator calculator = new Calculator();
         assertEquals(7, calculator.subtract(10, 3));
+    }
+
+    @Test
+    void  multiplyingTwoPositiveNumbersReturnsTheirProduct(){
+        Calculator calculator = new Calculator();
+        assertEquals(15, calculator.multiply(3, 5));
+    }
+
+
+    @Test
+    void multiplyingAnyNumberByZeroReturnsZero(){
+        Calculator calculator = new Calculator();
+        assertEquals(0, calculator.multiply(5, 0));
     }
 }
